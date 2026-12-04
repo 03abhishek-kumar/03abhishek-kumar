@@ -1,23 +1,11 @@
 <div align="center">
-<table>
-<tr>
-<td>
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=900&size=34&duration=2500&pause=1000&color=2DBA4E&center=true&vCenter=true&width=700&lines=HI%2C+I'M+ABHISHEK;I+BUILD+EDUVANTIX;I+CONTRIBUTE+TO+KUBERNETES" alt="typing" />
-</td>
-<td>
-<img src="https://skillicons.dev/icons?i=kubernetes" width="80" alt="Kubernetes" />
-</td>
-</tr>
-</table>
-</div>
 
-<div align="center">
-<i>"Build. Break. Learn. Repeat."</i>
-</div>
-<br>
-<div align="center">
-<kbd>
-<a href="mailto:ak5931431@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/03abhishek-kumar/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-</kbd>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2200&pause=900&color=2DBA4E&center=true&vCenter=true&width=640&height=60&lines=%24+whoami;abhishek+kumar+%E2%80%94+tech+lead+%40+datamindsx;%24+git+log+--author%3Dabhishek+kubernetes-sigs%2Fheadlamp;3+merged+%C2%B7+1+in+review;%24+cat+now.txt;shipping+eduvantix%2C+one+commit+at+a+time" alt="terminal" />
+
+`now` building **Eduvantix** at DatamindsX &nbsp;·&nbsp; `oss` contributing to **[kubernetes-sigs/headlamp](https://github.com/kubernetes-sigs/headlamp)**
+
+<img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,postgres,prisma,docker,kubernetes&theme=dark" height="36" />
+
+[linkedin ↗](https://www.linkedin.com/in/03abhishek-kumar/) &nbsp;·&nbsp; [email ↗](mailto:ak5931431@gmail.com)
+
 </div>
