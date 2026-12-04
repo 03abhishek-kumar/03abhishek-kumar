@@ -57,15 +57,4 @@ In review: [#9092](https://github.com/kubernetes-sigs/headlamp/pull/9092) — Hi
 
 ---
 
-### GitHub activity
-
-<div align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=03abhishek-kumar&show_icons=true&theme=github_dark&hide_border=true&count_private=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=03abhishek-kumar&layout=compact&theme=github_dark&hide_border=true" />
-<br/>
-<img src="https://raw.githubusercontent.com/03abhishek-kumar/03abhishek-kumar/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" />
-</div>
-
----
-
 I'm always happy to talk about open source, Kubernetes, or a project idea — reach out on [LinkedIn](https://www.linkedin.com/in/03abhishek-kumar/) or [email](mailto:ak5931431@gmail.com).
